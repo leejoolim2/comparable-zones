@@ -1,0 +1,21 @@
+[general]
+name=Comparable Zones
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+supportsQt6=yes
+hasProcessingProvider=yes
+description=Compare census or administrative areas whose boundaries changed: groups units of two dates into zones that cover the same ground, without splitting values by area.
+version=0.1.0
+author=Joolim Lee
+email=joolim.works@gmail.com
+about=Give it one polygon layer per date with the numbers to compare. Units that were split, merged or redrawn are grouped until both dates cover the same land, and the values are added up per zone, so totals stay as they were. Thin strips from boundaries that were only drawn again are ignored. The report checks the totals and shows how the result would change with other thresholds, and zones whose rate of change depends on the threshold are marked. Runs from the Vector menu, the Processing toolbox and models. No extra packages, no internet. Areal interpolation tools estimate values by area instead; the grouping method itself is established (IPUMS International, tongfen, geobr).
+homepage=https://github.com/leejoolim2/comparable-zones#readme
+tracker=https://github.com/leejoolim2/comparable-zones/issues
+repository=https://github.com/leejoolim2/comparable-zones
+license=GPL-2.0-or-later
+tags=census,administrative boundaries,boundary change,harmonization,population,crosswalk,time series
+category=Vector
+icon=icon.svg
+experimental=True
+deprecated=False
+changelog=0.1.0: first test version.
